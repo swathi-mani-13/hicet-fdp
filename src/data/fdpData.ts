@@ -36,6 +36,7 @@ export const PROGRAMME_INFO = {
   mode: 'Online Mode',
   campusImage: '/assets/hicet-campus.jpg',
   logoImage: '/assets/hicet-logo.png',
+  aicteLogoImage: '/assets/aicte-logo.png',
 } as const;
 
 export const ACCREDITATIONS = [
@@ -68,6 +69,7 @@ export const PRINCIPAL_MESSAGE = {
   designation: 'Principal / HICET',
   institution: 'Hindusthan College of Engineering and Technology, Coimbatore',
   roleInFdp: 'Patron',
+  portraitImage: '/assets/principal.png',
   quote: "Don't just aim to be successful. Aim to make a difference.",
   body: 'At Hindusthan College of Engineering and Technology, we remain committed to academic excellence, interdisciplinary research, and purposeful innovation. Through this AICTE ATAL Sponsored online faculty development initiative, the Department of Artificial Intelligence and Machine Learning brings together educators and researchers to engage critically with emerging cyber threats and intelligent security solutions that safeguard our digital future.',
 } as const;
@@ -214,7 +216,7 @@ export const ORGANISING_COMMITTEE: CommitteeMember[] = [
   },
   {
     role: 'Coordinator',
-    name: 'Dr. D. Sathesh Kumar',
+    name: 'Dr. Satheesh Kumar D',
     designation: 'Associate Professor / AIML',
     affiliation: 'Department of Artificial Intelligence and Machine Learning',
   },

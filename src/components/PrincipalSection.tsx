@@ -29,7 +29,7 @@ export function PrincipalSection() {
         />
 
         <div className="mt-12 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-          {/* Completely Empty Portrait Frame — Ready for Official Photograph Later */}
+          {/* Principal's Official Portrait */}
           <div className="lg:col-span-5 flex justify-center">
             <CinematicReveal delay={0.1} yOffset={24} className="w-full max-w-sm">
               <div className="relative rounded-3xl border border-amber-400/55 bg-white/90 p-4 shadow-[0_24px_60px_rgba(11,17,32,0.1)]">
@@ -51,12 +51,14 @@ export function PrincipalSection() {
                   aria-hidden="true"
                 />
 
-                {/* Completely Empty Portrait Frame — No AI, No Stock, No Placeholder Avatar */}
-                <div
-                  role="img"
-                  aria-label="Empty portrait frame reserved for Principal Dr. J. Jaya's official photograph"
-                  className="aspect-[4/5] w-full rounded-2xl border-2 border-dashed border-amber-400/70 bg-gradient-to-br from-[#FFFDF7] via-[#FFF9E6] to-[#FFF2DB]"
-                />
+                <div className="overflow-hidden rounded-2xl border border-amber-300/70 bg-[#FFFDF7]">
+                  <img
+                    src={PRINCIPAL_MESSAGE.portraitImage}
+                    alt={`${PRINCIPAL_MESSAGE.name}, ${PRINCIPAL_MESSAGE.designation}, ${PRINCIPAL_MESSAGE.institution}`}
+                    className="block aspect-[1024/935] w-full object-cover object-top"
+                    loading="lazy"
+                  />
+                </div>
 
                 <div className="mt-4 text-center">
                   <span className="inline-block rounded-full bg-[#0B1120] px-3 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#FFF044]">

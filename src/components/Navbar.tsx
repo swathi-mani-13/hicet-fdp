@@ -85,16 +85,25 @@ export function Navbar() {
               e.preventDefault();
               handleNavigate('home');
             }}
-            className="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF8A00] rounded-lg pr-2"
+            className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF8A00] rounded-lg pr-2 min-w-0"
           >
-            <div className="h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-white p-0.5 shadow-sm ring-1 ring-black/10 transition-transform duration-300 group-hover:scale-105">
-              <img
-                src={PROGRAMME_INFO.logoImage}
-                alt="Hindusthan College of Engineering and Technology Official Logo"
-                className="h-full w-full object-contain"
-              />
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              <div className="h-9 w-9 sm:h-10 sm:w-10 shrink-0 overflow-hidden rounded-lg bg-white p-0.5 shadow-sm ring-1 ring-black/10 transition-transform duration-300 group-hover:scale-105">
+                <img
+                  src={PROGRAMME_INFO.logoImage}
+                  alt="Hindusthan College of Engineering and Technology Official Logo"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+              <div className="flex h-9 sm:h-10 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-white p-0.5 shadow-sm ring-1 ring-black/10 transition-transform duration-300 group-hover:scale-105">
+                <img
+                  src={PROGRAMME_INFO.aicteLogoImage}
+                  alt="All India Council for Technical Education (AICTE) Official Logo"
+                  className="h-full w-auto object-contain"
+                />
+              </div>
             </div>
-            <div className="leading-tight">
+            <div className="leading-tight min-w-0">
               <span
                 className={`block text-sm font-bold tracking-tight transition-colors ${
                   scrolled ? 'text-[#0B1120]' : 'text-white'
