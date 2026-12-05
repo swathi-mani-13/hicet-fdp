@@ -2,6 +2,7 @@ import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { AboutSection } from './components/AboutSection';
+import { AccreditationsSection } from './components/AccreditationsSection';
 import { PrincipalSection } from './components/PrincipalSection';
 import { TopicsSection } from './components/TopicsSection';
 import { TimelineSection } from './components/TimelineSection';
@@ -25,6 +26,7 @@ export function App() {
         <main>
           <HeroSection />
           <AboutSection />
+          <AccreditationsSection />
           <PrincipalSection />
           <TopicsSection />
           <TimelineSection />

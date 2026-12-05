@@ -48,6 +48,52 @@ export const ACCREDITATIONS = [
   { badge: 'ATAL', detail: 'AICTE Training & Learning Academy' },
 ] as const;
 
+export interface InstitutionalLogoItem {
+  id: string;
+  label: string;
+  detail: string;
+  logoImage: string;
+  alt: string;
+}
+
+export const INSTITUTIONAL_LOGOS: InstitutionalLogoItem[] = [
+  {
+    id: 'hicet-25-years',
+    label: '25+ Years',
+    detail: 'Academic Excellence (Since 2000)',
+    logoImage: '/assets/hicet-25-years.png',
+    alt: 'HICET 25+ Years Academic Excellence (Since 2000) Official Emblem',
+  },
+  {
+    id: 'nirf',
+    label: 'NIRF',
+    detail: 'Engineering (201–300)',
+    logoImage: '/assets/nirf.png',
+    alt: 'NIRF Engineering (201–300) Official Recognition Logo',
+  },
+  {
+    id: 'nba',
+    label: 'NBA',
+    detail: '15 Accredited Programmes (Tier I)',
+    logoImage: '/assets/nba.png',
+    alt: 'NBA 15 Accredited Programmes Under Tier I Category Official Logo',
+  },
+  {
+    id: 'naac',
+    label: 'NAAC A++',
+    detail: 'CGPA Score: 3.60',
+    logoImage: '/assets/naac.png',
+    alt: 'NAAC A++ Accreditation CGPA Score 3.60 Official Seal',
+  },
+  {
+    id: 'atal',
+    label: 'ATAL',
+    detail: 'AICTE Training & Learning Academy',
+    logoImage: '/assets/atal.png',
+    alt: 'AICTE Training & Learning (ATAL) Academy Official Logo',
+  },
+];
+
 export const ABOUT_CONTENT = {
   eyebrow: 'About the Programme',
   heading: 'Advancing Cyber Defense Through Intelligent Systems',
